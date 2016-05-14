@@ -6,7 +6,7 @@ Hallintajärjestelmä kaverille, tarkoituksena on korvata paisunutta Excel taulu
 
 ![](https://github.com/smooshi/hallinta/blob/master/hallinta_db.png?raw=true)
 
-Isompi kuva erb.pdf pääkansion juuressa.
+Isompi kuva jos avaa kuvan eri ikkunaan!
 
 Kaikilla isommilla asioilla on "tyyppejä" kaverin toiveesta, esim. Ravintoloilla on tyyppi, joka on nimi ja kuvaus. Kaikki ravintolat ovat jotain tyyppiä. CompanyType, RestaurantType, DeviceType, etc.
 
