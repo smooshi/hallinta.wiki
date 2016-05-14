@@ -6,7 +6,13 @@ Hallintajärjestelmä kaverille, tarkoituksena on korvata paisunutta Excel taulu
 
 ![](https://github.com/smooshi/hallinta/blob/master/hallinta_db.png?raw=true)
 
+Isompi kuva erb.pdf pääkansion juuressa.
+
 Kaikilla isommilla asioilla on "tyyppejä" kaverin toiveesta, esim. Ravintoloilla on tyyppi, joka on nimi ja kuvaus. Kaikki ravintolat ovat jotain tyyppiä. CompanyType, RestaurantType, DeviceType, etc.
+
+Yrityksillä on ravintoloita, koska joskus ravintoloita ei laskuteta vaan laskutetaan useita ravintoloita omistavia yrityksiä. "Customer" on tällä hetkellä vähän epävarma taulu, joka olisi ehkä parempi poistaa/miettiä "agreement" tauluun sopivaksi. Sen on tarkoitus kuvata tämän hetkisiä ravintoloita jotka ovat asiakkaita ja näyttää asiakkuuden keston.
+
+Agreement on tietokannan isoin hässäkkä. Agreement, tästä eteenpäin Sopimus, on yhden ravintolan kanssa tehtävä asiakkuussopimus johon liittyy joko ohjelmiston myynti (esim. kassa- tai varastojärjestelmä) tai jonkinlaista laitteistoa (tabletteja, servereitä...). Laitteisto tarvitsee identifiereitä, jotta tiedetään mikä serveri on missäkin jne. 
 
 <h2>Testausperiaate:</h2>
 
